@@ -1,4 +1,3 @@
-<h1>Event Lottery System – CRC Cards</h1>
 
 <h2>Logger</h2>
 <table border="1" cellpadding="6" cellspacing="0">
@@ -22,6 +21,7 @@
   </tr>
 </table>
 
+<h1>Notification System</h1>
 <h2>Notifier (Publisher–Subscriber / Observer Pattern)</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr>
@@ -73,6 +73,7 @@
   </tr>
 </table>
 
+<h1>Database</h1>
 <h2>DBProxy (Proxy Pattern)</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr>
@@ -306,6 +307,7 @@
   </tr>
 </table>
 
+<h1>UI & Controller</h1>
 <h2>MainActivity</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr>
@@ -334,8 +336,6 @@
     </td>
   </tr>
 </table>
-
-<h1>UI & Controller CRC Cards</h1>
 
 <h2>SignInFragment</h2>
 <table border="1" cellpadding="6" cellspacing="0">
@@ -797,7 +797,3 @@
     </td>
   </tr>
 </table>
-
-
-
-
