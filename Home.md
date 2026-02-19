@@ -1,7 +1,7 @@
 ## Project Workflow:
 1. Work in a branch
 2. Open a pull request
-3. At least one teammate approves
+3. One other teammate approves
 4. Squash and merge
 
 # Part 2
