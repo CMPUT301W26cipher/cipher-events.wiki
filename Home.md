@@ -1,4 +1,8 @@
-Welcome to the cipher-events wiki!
+## Project Workflow:
+1. Work in a branch
+2. Open a pull request
+3. At least one teammate approves
+4. Squash and merge
 
 # Part 2
 ## [Product Backlog](https://github.com/orgs/CMPUT301W26cipher/projects/4/views/1)
