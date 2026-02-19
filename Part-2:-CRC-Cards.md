@@ -8,7 +8,7 @@
   <tr>
     <td>
       <ul>
-        <li>Maintain log of notifications</li>
+        <li>Maintain notification log</li>
         <li>Maintain DBProxy log</li>
       </ul>
     </td>
@@ -31,10 +31,10 @@
   <tr>
     <td>
       <ul>
-        <li>Store subscribers</li>
-        <li>Add subscribers</li>
-        <li>Remove subscribers</li>
-        <li>Notify subscribers with Message</li>
+<li>Store list of entrants</li>
+        <li>Add entrants</li>
+        <li>Remove entrants</li>
+        <li>Notify entrants with Message</li>
         <li>Log to Logger</li>
       </ul>
     </td>
@@ -111,9 +111,8 @@
   <tr>
     <td>
       <ul>
-        <li>Store events</li>
         <li>Add events</li>
-        <li>Read events</li>
+        <li>Get events</li>
         <li>Update events</li>
         <li>Delete events</li>
       </ul>
@@ -142,11 +141,10 @@
             <li>Description</li>
             <li>Time</li>
             <li>Place</li>
-            <li>Poster</li>
+            <li>Image/Poster</li>
             <li>Organizer</li>
             <li>Entrants</li>
             <li>Attendees</li>
-            <li>Image</li>
           </ul>
         </li>
       </ul>
@@ -168,10 +166,10 @@
   <tr>
     <td>
       <ul>
-        <li>Store user profiles</li>
-        <li>Update profile information</li>
-        <li>Delete profiles</li>
-        <li>Fetch user history</li>
+        <li>Add events</li>
+        <li>Get users</li>
+        <li>Update users</li>
+        <li>Delete users</li>
       </ul>
     </td>
     <td>
@@ -192,12 +190,22 @@
   <tr>
     <td>
       <ul>
-        <li>Device ID</li>
-        <li>Store personal info (name, email, phone)</li>
+        <li>Store personal info
+<ul>
+<li>Device ID</li>
+<li>Name</li>
+<li>Email</li>
+<li>Phone (optional)</li>
+<li>Profile picture (optional)</li>
+</ul>
+</li>
+<li>App behaviour</li>
+<ul>
         <li>Join/leave waiting lists</li>
         <li>Accept or decline invitations</li>
         <li>View event history</li>
         <li>Manage notification preferences</li>
+</ul>
       </ul>
     </td>
     <td>
@@ -219,8 +227,10 @@
   <tr>
     <td>
       <ul>
-        <li>Store organizer accounts</li>
-        <li>Retrieve organizer events</li>
+        <li>Add organizers </li>
+        <li>Get organizers </li>
+        <li>Update organizers </li>
+        <li>Delete organizers </li>
       </ul>
     </td>
     <td>
@@ -241,12 +251,24 @@
   <tr>
     <td>
       <ul>
+<li>Store organizer info
+<ul>
+<li>Device ID</li>
+<li>Name</li>
+<li>Email</li>
+<li>Phone (optional)</li>
+<li>Profile picture (optional)</li>
+</ul>
+</li>
+<li>App Behaviour</li>
+<ul>
         <li>Upload/update event posters</li>
         <li>Enable/disable geolocation requirement</li>
         <li>Trigger lottery draw</li>
         <li>View entrants and attendees</li>
         <li>Send notifications</li>
         <li>Export final attendee list</li>
+</ul>
       </ul>
     </td>
     <td>
@@ -268,7 +290,10 @@
   <tr>
     <td>
       <ul>
-        <li>Store admin accounts</li>
+        <li>Add admins</li>
+        <li>Get admins</li>
+        <li>Update admins</li>
+        <li>Delete admins</li>
       </ul>
     </td>
     <td>
@@ -289,12 +314,25 @@
   <tr>
     <td>
       <ul>
+<li>Store admin info
+<ul>
+<li>Device ID</li>
+<li>Name</li>
+<li>Email</li>
+<li>Phone (optional)</li>
+<li>Profile picture (optional)</li>
+</ul>
+</li>
+<li>App Behaviour
+<ul>
         <li>Remove events</li>
         <li>Remove users and organizers</li>
         <li>Remove uploaded images</li>
         <li>Browse events, profiles, images</li>
         <li>Review notification logs</li>
       </ul>
+</ul>
+</li>
     </td>
     <td>
       <ul>
@@ -346,8 +384,8 @@
   <tr>
     <td>
       <ul>
-        <li>Render UI on state change</li>
-        <li>Pass user input to SignInController</li>
+        <li>Display sign in page</li>
+<li>Might not be needed but we could do it anyway [See US 01.07.01]</li>
       </ul>
     </td>
     <td>
@@ -372,6 +410,7 @@
         <li>Authenticate user</li>
         <li>Interact with database</li>
         <li>Optional: Single Sign-On with Google account</li>
+<li>Might not be needed but we could do it anyway [See US 01.07.01]</li>
       </ul>
     </td>
     <td>
@@ -396,7 +435,7 @@
     <td>
       <ul>
         <li>Display event listings</li>
-        <li>Support filters (interest, availability)</li>
+        <li>Display event filters (interest, availability)</li>
       </ul>
     </td>
     <td>
@@ -419,7 +458,6 @@
       <ul>
         <li>Fetch events</li>
         <li>Apply filters</li>
-        <li>Update UI state</li>
       </ul>
     </td>
     <td>
@@ -441,8 +479,8 @@
   <tr>
     <td>
       <ul>
-        <li>Display and edit user profile</li>
-        <li>Show event history</li>
+        <li>Display user profile</li>
+        <li>Display event history</li>
       </ul>
     </td>
     <td>
@@ -463,7 +501,8 @@
   <tr>
     <td>
       <ul>
-        <li>Load/update user profile</li>
+        <li>Fetch user profile</li>
+<li>Update user profile</li>
         <li>Delete profile</li>
       </ul>
     </td>
@@ -529,9 +568,9 @@
   <tr>
     <td>
       <ul>
-        <li>Collect event details</li>
-        <li>Upload poster</li>
-        <li>Submit event creation</li>
+        <li>Display form for collecting event details</li>
+        <li>Display button to upload poster</li>
+        <li>Display button to create event</li>
       </ul>
     </td>
     <td>
@@ -597,7 +636,7 @@
   <tr>
     <td>
       <ul>
-        <li>Load event details</li>
+        <li>Fetch event details</li>
         <li>Handle join/leave waiting list</li>
       </ul>
     </td>
@@ -642,7 +681,7 @@
   <tr>
     <td>
       <ul>
-        <li>Get notification history</li>
+        <li>Fetch notification history</li>
         <li>Mark notifications as read</li>
       </ul>
     </td>
@@ -667,33 +706,12 @@
       <ul>
         <li>Display entrant locations for a specific event</li>
         <li>Handle map UI interactions (zoom, pan, markers)</li>
-      </ul>
-    </td>
-    <td>
-      <ul>
-        <li>MainActivity</li>
-        <li>MapController</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<h2>MapController</h2>
-<table border="1" cellpadding="6" cellspacing="0">
-  <tr>
-    <th>Responsibilities</th>
-    <th>Collaborators</th>
-  </tr>
-  <tr>
-    <td>
-      <ul>
-        <li>Display entrant join locations</li>
         <li>Implement Google Maps API</li>
       </ul>
     </td>
     <td>
       <ul>
-        <li>MapFragment</li>
+        <li>MainActivity</li>
         <li>DBProxy</li>
         <li>Event</li>
         <li>User</li>
@@ -711,35 +729,15 @@
   <tr>
     <td>
       <ul>
-        <li>Fetch geolocation data</li>
-        <li>Provide map markers</li>
+        <li>Prompt user for QR code from camera</li>
+        <li>Scan QR code</li>
+        <li>Navigate to event details</li>
+<li>Join waiting list</li>
       </ul>
     </td>
     <td>
       <ul>
         <li>MainActivity</li>
-        <li>QRScanController</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<h2>QRScanController</h2>
-<table border="1" cellpadding="6" cellspacing="0">
-  <tr>
-    <th>Responsibilities</th>
-    <th>Collaborators</th>
-  </tr>
-  <tr>
-    <td>
-      <ul>
-        <li>Scan QR codes</li>
-        <li>Navigate to event details</li>
-      </ul>
-    </td>
-    <td>
-      <ul>
-        <li>QRScanFragment</li>
       </ul>
     </td>
   </tr>
@@ -754,7 +752,7 @@
   <tr>
     <td>
       <ul>
-        <li>Display notification logs</li>
+        <li>Display notification log</li>
         <li>Display lists of:
           <ul>
             <li>Events</li>
@@ -782,7 +780,6 @@
   <tr>
     <td>
       <ul>
-        <li>Display admin tools</li>
         <li>Remove events, profiles, organisers</li>
       </ul>
     </td>
