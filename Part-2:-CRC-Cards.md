@@ -1,4 +1,3 @@
-
 <h2>Logger</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr>
@@ -31,7 +30,7 @@
   <tr>
     <td>
       <ul>
-<li>Store list of entrants</li>
+        <li>Store list of entrants</li>
         <li>Add entrants</li>
         <li>Remove entrants</li>
         <li>Notify entrants with Message</li>
@@ -191,21 +190,21 @@
     <td>
       <ul>
         <li>Store personal info
-<ul>
-<li>Device ID</li>
-<li>Name</li>
-<li>Email</li>
-<li>Phone (optional)</li>
-<li>Profile picture (optional)</li>
-</ul>
-</li>
-<li>App behaviour</li>
-<ul>
-        <li>Join/leave waiting lists</li>
-        <li>Accept or decline invitations</li>
-        <li>View event history</li>
-        <li>Manage notification preferences</li>
-</ul>
+          <ul>
+            <li>Device ID</li>
+            <li>Name</li>
+            <li>Email</li>
+            <li>Phone (optional)</li>
+            <li>Profile picture (optional)</li>
+          </ul>
+        </li>
+        <li>App behaviour</li>
+        <ul>
+          <li>Join/leave waiting lists</li>
+          <li>Accept or decline invitations</li>
+          <li>View event history</li>
+          <li>Manage notification preferences</li>
+        </ul>
       </ul>
     </td>
     <td>
@@ -251,24 +250,24 @@
   <tr>
     <td>
       <ul>
-<li>Store organizer info
-<ul>
-<li>Device ID</li>
-<li>Name</li>
-<li>Email</li>
-<li>Phone (optional)</li>
-<li>Profile picture (optional)</li>
-</ul>
-</li>
-<li>App Behaviour</li>
-<ul>
-        <li>Upload/update event posters</li>
-        <li>Enable/disable geolocation requirement</li>
-        <li>Trigger lottery draw</li>
-        <li>View entrants and attendees</li>
-        <li>Send notifications</li>
-        <li>Export final attendee list</li>
-</ul>
+        <li>Store organizer info
+          <ul>
+            <li>Device ID</li>
+            <li>Name</li>
+            <li>Email</li>
+            <li>Phone (optional)</li>
+            <li>Profile picture (optional)</li>
+          </ul>
+        </li>
+        <li>App Behaviour</li>
+        <ul>
+          <li>Upload/update event posters</li>
+          <li>Enable/disable geolocation requirement</li>
+          <li>Trigger lottery draw</li>
+          <li>View entrants and attendees</li>
+          <li>Send notifications</li>
+          <li>Export final attendee list</li>
+        </ul>
       </ul>
     </td>
     <td>
@@ -314,25 +313,25 @@
   <tr>
     <td>
       <ul>
-<li>Store admin info
-<ul>
-<li>Device ID</li>
-<li>Name</li>
-<li>Email</li>
-<li>Phone (optional)</li>
-<li>Profile picture (optional)</li>
-</ul>
-</li>
-<li>App Behaviour
-<ul>
-        <li>Remove events</li>
-        <li>Remove users and organizers</li>
-        <li>Remove uploaded images</li>
-        <li>Browse events, profiles, images</li>
-        <li>Review notification logs</li>
+        <li>Store admin info
+          <ul>
+            <li>Device ID</li>
+            <li>Name</li>
+            <li>Email</li>
+            <li>Phone (optional)</li>
+            <li>Profile picture (optional)</li>
+          </ul>
+        </li>
+        <li>App Behaviour
+          <ul>
+            <li>Remove events</li>
+            <li>Remove users and organizers</li>
+            <li>Remove uploaded images</li>
+            <li>Browse events, profiles, images</li>
+            <li>Review notification logs</li>
+          </ul>
       </ul>
-</ul>
-</li>
+      </li>
     </td>
     <td>
       <ul>
@@ -385,7 +384,7 @@
     <td>
       <ul>
         <li>Display sign in page</li>
-<li>Might not be needed but we could do it anyway [See US 01.07.01]</li>
+        <li>Might not be needed but we could do it anyway [See US 01.07.01]</li>
       </ul>
     </td>
     <td>
@@ -410,7 +409,7 @@
         <li>Authenticate user</li>
         <li>Interact with database</li>
         <li>Optional: Single Sign-On with Google account</li>
-<li>Might not be needed but we could do it anyway [See US 01.07.01]</li>
+        <li>Might not be needed but we could do it anyway [See US 01.07.01]</li>
       </ul>
     </td>
     <td>
@@ -502,8 +501,8 @@
     <td>
       <ul>
         <li>Fetch user profile</li>
-<li>Update user profile</li>
-        <li>Delete profile</li>
+        <li>Update user profile</li>
+        <li>Delete user profile</li>
       </ul>
     </td>
     <td>
@@ -732,12 +731,15 @@
         <li>Prompt user for QR code from camera</li>
         <li>Scan QR code</li>
         <li>Navigate to event details</li>
-<li>Join waiting list</li>
+        <li>Join waiting list</li>
       </ul>
     </td>
     <td>
       <ul>
         <li>MainActivity</li>
+        <li>DBProxy</li>
+        <li>Event</li>
+        <li>User</li>
       </ul>
     </td>
   </tr>
