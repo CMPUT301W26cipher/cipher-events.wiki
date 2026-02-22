@@ -1,2 +1,2 @@
 ![alt](url)
-<img width="5053" height="5250" alt="CMPUT 301 App UI" src="https://github.com/user-attachments/assets/a0e48621-086b-49f8-bbdc-0972e0ba12e2" />
+<img width="2527" height="2625" alt="CMPUT 301 App UI (2)" src="https://github.com/user-attachments/assets/c9dd051c-e6db-4db1-8d04-791196cfec89" />
