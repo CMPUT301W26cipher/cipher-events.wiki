@@ -4,4 +4,5 @@
 
 ## Story Board Use Case Flows:
 
-<img width="5053" height="5250" alt="CMPUT 301 App UI" src="https://github.com/user-attachments/assets/a57b4fb0-eb6c-45d6-9b50-f3c758387aba" />
+<img width="5053" height="5250" alt="CMPUT 301 App UI" src="https://github.com/user-attachments/assets/e464a2db-beed-411f-9832-7361fb2bf9d7" />
+
