@@ -1,6 +1,6 @@
 ## Story Board Descriptions
 
-<img width="818" height="1451" alt="screen_descriptions" src="https://github.com/user-attachments/assets/9bb34855-5065-406c-8333-f1e2625d0ff3" />
+<img width="1027" height="2683" alt="screen_descriptions drawio (1)" src="https://github.com/user-attachments/assets/5058fb3d-3b13-4ff5-9727-5c498fc5c164" />
 
 ## Story Board Use Case Flows:
 
