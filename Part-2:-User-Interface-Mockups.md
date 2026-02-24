@@ -1,6 +1,6 @@
 ## Story Board Descriptions
 
-<img width="1036" height="3837" alt="CMPUT 301 Story Board Descriptions drawio" src="https://github.com/user-attachments/assets/42a233b4-f404-4da1-9bfb-98b1b87ca879" />
+<img width="1036" height="3837" alt="CMPUT 301 Story Board Descriptions drawio" src="https://github.com/user-attachments/assets/d26da687-df4c-4d39-b1b3-47c8e77198e8" />
 
 
 ## Story Board Use Case Flows:
