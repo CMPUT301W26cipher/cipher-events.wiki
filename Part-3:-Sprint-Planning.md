@@ -6,7 +6,7 @@
 - Addressing Backlog feedback:
   - Implementing acceptance criteria
 - Working on:
-  - Waiting List
+  - Waiting List & Lottery System
   - Event Browsing & Registration
   - Organizer Event Management
   - Notifications
@@ -28,7 +28,7 @@
 - Addressing CRC feedback:
   - Have it done
 - Working on:
-  - Waiting List
+  - Waiting List & Lottery System
   - Event Browsing & Registration
 
 ### Rachel
