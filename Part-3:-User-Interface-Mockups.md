@@ -8,7 +8,8 @@ Implemented Feedback into screens
 ## Story Board Use Case Flows:
 
 <img 
-  src="https://github.com/user-attachments/assets/ce51c64d-d102-43a9-ae69-f58eeedc722a" 
+  src="https://github.com/user-attachments/assets/598495bc-b29c-4c63-88ce-ac9b7a1d6668" 
   alt="CMPUT 301 App UI"
   style="max-width: 100%; height: auto;"
 />
+
