@@ -1,10 +1,9 @@
 ## Story Board Descriptions
 
-<img
-  src="https://github.com/user-attachments/assets/6a2674a8-e4cd-4b53-80ae-672cea1e16b1"
-  alt="CMPUT 301 Story Board Descriptions drawio (2)"
-  style="max-width: 100%; height: auto;"
-/>
+Implemented Feedback into screens
+
+<img width="1035" height="4975" alt="UI REVAMPED! drawio" src="https://github.com/user-attachments/assets/4b198940-0e26-4f8a-863d-6c1e22604ed4" />
+
 
 ## Story Board Use Case Flows:
 
