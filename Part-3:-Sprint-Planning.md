@@ -46,6 +46,34 @@
 
 
 # Sprint 2: March 13 – March 19
+* Very good progress on user stories in Sprint 1. Half are completed.
+* Following this trajectory, we will finish all the user stories by Sprint 3, along with connecting its components.
+* Then Sprint 4/5 will be dedicated towards polishing, bug fixing, and a WOW factor.
+
+### Siqi
+- Working on:
+  - Organizer Event Management
+  - Notifications
+
+### Jiaqi
+- Working on:
+  - Admin Control Panel
+
+### Don
+- Working on:
+  - Notifications
+
+### Lisa
+- Working on:
+  - Admin Control Panel
+
+### Rachel
+- Working on:
+  - Admin Control Panel
+
+### Pragati
+- Working on:
+  - Waiting List & Lottery System
 
 # Sprint 3: March 20 – March 26
 
